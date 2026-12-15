@@ -3,7 +3,7 @@
   "stats": {
     "strains": 88,
     "lbs": 313.0,
-    "photos": 33
+    "photos": 44
   },
   "items": [
     {
@@ -208,8 +208,8 @@
       "thc": "28–31%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/lso-iced-bluefin-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         700,
@@ -223,8 +223,8 @@
       "thc": "27–30%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/astro-platinum-pink-tuna-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         700,
@@ -268,8 +268,8 @@
       "thc": "28–31%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/craft-platinum-pink-wagyu.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         725.0,
@@ -538,8 +538,8 @@
       "thc": "27–30%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/lso-diablo-platinum-death-bubba-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         700,
@@ -553,8 +553,8 @@
       "thc": "28–31%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/craft-death-tuna-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         700,
@@ -568,8 +568,8 @@
       "thc": "28–31%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/greasy-rockstar-wagyu-mids.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         725.0,
@@ -583,8 +583,8 @@
       "thc": "27–30%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/platinum-pink-rockstar-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         750.0,
         700,
@@ -898,8 +898,8 @@
       "thc": "25–28%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/lso-diablo-death-bubba-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         1000.0,
         700,
@@ -943,8 +943,8 @@
       "thc": "28–31%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/craft-death-tuna.jpg",
+      "newShipment": true,
       "prices": [
         1000.0,
         975.0,
@@ -1018,8 +1018,8 @@
       "thc": "27–30%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/lso-double-death-bubba-quad-smalls.jpg",
+      "newShipment": true,
       "prices": [
         1100.0,
         700,
@@ -1153,8 +1153,8 @@
       "thc": "25–28%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": null,
-      "newShipment": false,
+      "image": "cards/lso-iced-pink-bluefins.jpg",
+      "newShipment": true,
       "prices": [
         1100.0,
         1050.0,
