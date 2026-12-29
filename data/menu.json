@@ -1,14 +1,74 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-29",
   "stats": {
-    "strains": 88,
-    "lbs": 313.0,
-    "photos": 44
+    "strains": 103,
+    "lbs": 403.3,
+    "photos": 35
   },
   "items": [
     {
+      "name": "Bumper OG",
+      "qty": 12.7,
+      "type": "Indica Dominant",
+      "thc": "19-24%",
+      "cbd": "<1%",
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        295.0,
+        285.0,
+        270.0
+      ]
+    },
+    {
+      "name": "Halle Berry",
+      "qty": 14.8,
+      "type": "Hybrid",
+      "thc": "20–30%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        395.0,
+        370.0,
+        345.0
+      ]
+    },
+    {
+      "name": "Rock Candy",
+      "qty": 15.8,
+      "type": "Indica Dominant",
+      "thc": "15–19%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        395.0,
+        370.0,
+        345.0
+      ]
+    },
+    {
+      "name": "Pomegranate Lime",
+      "qty": 25.7,
+      "type": "Indica Dominant",
+      "thc": "16–18%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        395.0,
+        370.0,
+        345.0
+      ]
+    },
+    {
       "name": "Zesty Palms",
-      "qty": 19.0,
+      "qty": 16.7954,
       "type": "Indica Dominant",
       "thc": "18-22%",
       "cbd": "<1%",
@@ -22,23 +82,113 @@
       ]
     },
     {
-      "name": "Black Cherry Punch",
-      "qty": 5.0,
+      "name": "GMO Smalls",
+      "qty": 10.5,
       "type": "Indica Dominant",
-      "thc": "20-23%",
+      "thc": "22–30%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        525.0,
+        375.0,
+        350.0
+      ]
+    },
+    {
+      "name": "Fruit by the Foot Smalls",
+      "qty": 17.1,
+      "type": "Indica Dominant",
+      "thc": "18–23%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        525.0,
+        375.0,
+        350.0
+      ]
+    },
+    {
+      "name": "Banoffee Smalls",
+      "qty": 11.2,
+      "type": "Unverified",
+      "thc": "Unverified",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        525.0,
+        375.0,
+        350.0
+      ]
+    },
+    {
+      "name": "Garlic Jam Smalls",
+      "qty": 25.7,
+      "type": "Indica Dominant",
+      "thc": "16–26%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        525.0,
+        375.0,
+        350.0
+      ]
+    },
+    {
+      "name": "OHMS",
+      "qty": 4.0,
+      "type": "Hybrid",
+      "thc": "22-25%",
       "cbd": "<1%",
       "kgBag": false,
       "image": null,
       "newShipment": false,
       "prices": [
-        485.0,
-        460.0,
-        435.0
+        575.0,
+        550.0,
+        525.0
+      ]
+    },
+    {
+      "name": "Chirados Smalls",
+      "qty": 2.0,
+      "type": "Unverified",
+      "thc": "Unverified",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        575.0,
+        550.0,
+        525.0
+      ]
+    },
+    {
+      "name": "Mimosa Smalls",
+      "qty": 5.0,
+      "type": "Sativa Dominant",
+      "thc": "19–27%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        575.0,
+        550.0,
+        525.0
       ]
     },
     {
       "name": "Cherry Gelato Smalls",
-      "qty": 3.0,
+      "qty": 1.0,
       "type": "Sativa Dominant",
       "thc": "18-21%",
       "cbd": "<1%",
@@ -52,8 +202,38 @@
       ]
     },
     {
+      "name": "White Widow",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "18–25%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        600.0,
+        575.0,
+        550.0
+      ]
+    },
+    {
+      "name": "Black Cherry Mids",
+      "qty": 3.0,
+      "type": "Indica Dominant",
+      "thc": "20–23%",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        600.0,
+        575.0,
+        550.0
+      ]
+    },
+    {
       "name": "Lemon Drop MAC",
-      "qty": 4.0,
+      "qty": 1.0,
       "type": "Sativa Dominant",
       "thc": "18–22%",
       "cbd": "<1%",
@@ -68,7 +248,7 @@
     },
     {
       "name": "Cadillac Rainbow",
-      "qty": 5.0,
+      "qty": 3.0,
       "type": "Indica Dominant",
       "thc": "23–27%",
       "cbd": "<1%",
@@ -97,23 +277,8 @@
       ]
     },
     {
-      "name": "Mega Gelato",
-      "qty": 3.0,
-      "type": "Sativa",
-      "thc": "19–24%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        700.0,
-        675.0,
-        650.0
-      ]
-    },
-    {
       "name": "King Louis",
-      "qty": 3.0,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "19–23%",
       "cbd": "<1%",
@@ -158,7 +323,7 @@
     },
     {
       "name": "Pre '98 Death Bubba Smalls",
-      "qty": 5.0,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "22–26%",
       "cbd": "<1%",
@@ -172,38 +337,23 @@
       ]
     },
     {
-      "name": "Gastro Pop",
-      "qty": 2.0,
-      "type": "Sativa Dominant",
-      "thc": "26–29%",
+      "name": "Craft Pinkman Goos Quad Smalls (DZM)",
+      "qty": 9.0,
+      "type": "Indica",
+      "thc": "27–30%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": "cards/gastro-pop.jpg",
-      "newShipment": true,
-      "prices": [
-        700.0,
-        675.0,
-        650.0
-      ]
-    },
-    {
-      "name": "Strawberry Sunset",
-      "qty": 2.0,
-      "type": "Sativa Dominant",
-      "thc": "19–24%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/strawberry-sunset.jpg",
-      "newShipment": true,
+      "image": null,
+      "newShipment": false,
       "prices": [
         725.0,
-        700.0,
-        675.0
+        700,
+        675
       ]
     },
     {
       "name": "LSO Iced Bluefin Quad Smalls",
-      "qty": 10.0,
+      "qty": 12.0,
       "type": "Hybrid",
       "thc": "28–31%",
       "cbd": "<1%",
@@ -247,6 +397,21 @@
       ]
     },
     {
+      "name": "Pink Wagyu Quad Smalls",
+      "qty": 1.5,
+      "type": "Indica",
+      "thc": "28–31%",
+      "cbd": "<1%",
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        750.0,
+        700,
+        675
+      ]
+    },
+    {
       "name": "Platinum Pink Smalls",
       "qty": 0.5,
       "type": "Indica",
@@ -278,7 +443,7 @@
     },
     {
       "name": "LSO Gucci Pink Quad Smalls",
-      "qty": 3.5,
+      "qty": 1.5,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -293,7 +458,7 @@
     },
     {
       "name": "Pink Chappo Quad Smalls",
-      "qty": 3.0,
+      "qty": 3.5,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -322,36 +487,6 @@
       ]
     },
     {
-      "name": "Death Gas Smalls",
-      "qty": 3.0,
-      "type": "Indica",
-      "thc": "27-30%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        750.0,
-        700,
-        675
-      ]
-    },
-    {
-      "name": "Astro Gas Smalls",
-      "qty": 1.0,
-      "type": "Indica",
-      "thc": "27-30%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        750.0,
-        725.0,
-        700.0
-      ]
-    },
-    {
       "name": "Double Death Bubba Quad Smalls",
       "qty": 6.0,
       "type": "Indica",
@@ -367,23 +502,8 @@
       ]
     },
     {
-      "name": "Craft Pinkman Goos",
-      "qty": 14.0,
-      "type": "Indica",
-      "thc": "27–30%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/craft-pinkman-goos.jpg",
-      "newShipment": true,
-      "prices": [
-        750.0,
-        725.0,
-        700.0
-      ]
-    },
-    {
       "name": "Craft Death Bubba Quad Smalls",
-      "qty": 2.0,
+      "qty": 1.0,
       "type": "Indica",
       "thc": "27-30%",
       "cbd": "<1%",
@@ -398,7 +518,7 @@
     },
     {
       "name": "Craft Death Wagyu Quad Smalls",
-      "qty": 2.0,
+      "qty": 0.5,
       "type": "Indica",
       "thc": "28–31%",
       "cbd": "<1%",
@@ -428,7 +548,7 @@
     },
     {
       "name": "Craft Gucci Tyson Quad Smalls",
-      "qty": 5.0,
+      "qty": 1.5,
       "type": "Indica",
       "thc": "27-30%",
       "cbd": "<1%",
@@ -443,7 +563,7 @@
     },
     {
       "name": "LSO Iron Mike Tyson Quad Smalls",
-      "qty": 13.5,
+      "qty": 12.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -458,7 +578,7 @@
     },
     {
       "name": "Craft Gucci Pink Quad Smalls",
-      "qty": 2.0,
+      "qty": 2.5,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -488,7 +608,7 @@
     },
     {
       "name": "Death Bubba OG",
-      "qty": 2.5,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "25–28%",
       "cbd": "<1%",
@@ -518,7 +638,7 @@
     },
     {
       "name": "Diablo Pink Tyson Quad Smalls",
-      "qty": 14.0,
+      "qty": 6.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -533,7 +653,7 @@
     },
     {
       "name": "LSO Diablo Platinum Death Bubba Quad Smalls",
-      "qty": 7.0,
+      "qty": 6.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -563,7 +683,7 @@
     },
     {
       "name": "Greasy Rockstar Wagyu mids",
-      "qty": 2.0,
+      "qty": 6.0,
       "type": "Indica",
       "thc": "28–31%",
       "cbd": "<1%",
@@ -593,7 +713,7 @@
     },
     {
       "name": "Pink Death",
-      "qty": 0.5,
+      "qty": 2.5,
       "type": "Indica",
       "thc": "25-30%",
       "cbd": "<1%",
@@ -668,7 +788,7 @@
     },
     {
       "name": "RS Tuna Mid",
-      "qty": 1.5,
+      "qty": 1.0,
       "type": "Indica Dominant",
       "thc": "22–26%",
       "cbd": "<1%",
@@ -742,36 +862,6 @@
       ]
     },
     {
-      "name": "Blueberry Sugar",
-      "qty": 2.0,
-      "type": "Indica Dominant",
-      "thc": "26–30%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/blueberry-sugar.jpg",
-      "newShipment": true,
-      "prices": [
-        925.0,
-        900.0,
-        850.0
-      ]
-    },
-    {
-      "name": "Gummies",
-      "qty": 2.0,
-      "type": "Sativa Dominant",
-      "thc": "20–26%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/gummies.jpg",
-      "newShipment": true,
-      "prices": [
-        925.0,
-        900.0,
-        850.0
-      ]
-    },
-    {
       "name": "Rockstar Tuna",
       "qty": 1.0,
       "type": "Indica Dominant",
@@ -787,8 +877,23 @@
       ]
     },
     {
+      "name": "Gucci Tyson",
+      "qty": 3.0,
+      "type": "Indica",
+      "thc": "27-30%",
+      "cbd": "<1%",
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        950.0,
+        925.0,
+        875.0
+      ]
+    },
+    {
       "name": "BC Bluefin",
-      "qty": 2.0,
+      "qty": 1.0,
       "type": "Indica Dominant",
       "thc": "28–31%",
       "cbd": "<1%",
@@ -802,23 +907,8 @@
       ]
     },
     {
-      "name": "Candy Star",
-      "qty": 3.0,
-      "type": "Sativa Dominant",
-      "thc": "20–26%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/candy-star.jpg",
-      "newShipment": true,
-      "prices": [
-        975.0,
-        950.0,
-        900.0
-      ]
-    },
-    {
       "name": "Death Bubba Gas",
-      "qty": 3.0,
+      "qty": 1.0,
       "type": "Hybrid",
       "thc": "29–32%",
       "cbd": "<1%",
@@ -833,7 +923,7 @@
     },
     {
       "name": "Craft Iron Mike Tyson",
-      "qty": 1.0,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "27-30%",
       "cbd": "<1%",
@@ -848,7 +938,7 @@
     },
     {
       "name": "Gucci Pink Gas",
-      "qty": 4.5,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "27-30%",
       "cbd": "<1%",
@@ -877,6 +967,21 @@
       ]
     },
     {
+      "name": "Craft Pinkman Goos (MOP)",
+      "qty": 4.0,
+      "type": "Indica",
+      "thc": "27–30%",
+      "cbd": "<1%",
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1000.0,
+        975.0,
+        925.0
+      ]
+    },
+    {
       "name": "Craft Hangman Death Bubba",
       "qty": 5.0,
       "type": "Indica",
@@ -893,7 +998,7 @@
     },
     {
       "name": "LSO Diablo Death Bubba Quad Smalls",
-      "qty": 8.0,
+      "qty": 4.0,
       "type": "Indica",
       "thc": "25–28%",
       "cbd": "<1%",
@@ -907,23 +1012,8 @@
       ]
     },
     {
-      "name": "Diablo Bubba Gas",
-      "qty": 2.0,
-      "type": "Sativa Dominant",
-      "thc": "20–25%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        1000.0,
-        975.0,
-        925.0
-      ]
-    },
-    {
       "name": "LSO Ghost Pinks",
-      "qty": 4.0,
+      "qty": 3.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -983,7 +1073,7 @@
     },
     {
       "name": "LSO Bluefin Tuna",
-      "qty": 5.0,
+      "qty": 6.0,
       "type": "Indica",
       "thc": "25–28%",
       "cbd": "<1%",
@@ -998,7 +1088,7 @@
     },
     {
       "name": "Iced Bluefin Gas",
-      "qty": 3.0,
+      "qty": 2.0,
       "type": "Sativa Dominant",
       "thc": "25–29%",
       "cbd": "<1%",
@@ -1013,7 +1103,7 @@
     },
     {
       "name": "LSO Double Death Bubba Quad Smalls",
-      "qty": 11.5,
+      "qty": 5.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -1028,7 +1118,7 @@
     },
     {
       "name": "LSO Pink Chappo",
-      "qty": 3.0,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -1058,7 +1148,7 @@
     },
     {
       "name": "Bubba Bigs",
-      "qty": 5.5,
+      "qty": 3.5,
       "type": "Indica",
       "thc": "25-27%",
       "cbd": "<1%",
@@ -1087,23 +1177,8 @@
       ]
     },
     {
-      "name": "RS Tuna Large",
-      "qty": 4.0,
-      "type": "Indica Dominant",
-      "thc": "23–27%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        1100.0,
-        1050.0,
-        1000.0
-      ]
-    },
-    {
       "name": "Pre '98 Death Bubba Large",
-      "qty": 1.0,
+      "qty": 3.0,
       "type": "Indica",
       "thc": "22–26%",
       "cbd": "<1%",
@@ -1133,7 +1208,7 @@
     },
     {
       "name": "LSO Iron Rambo Mike Tyson",
-      "qty": 8.0,
+      "qty": 2.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -1148,7 +1223,7 @@
     },
     {
       "name": "LSO Iced Pink Bluefins",
-      "qty": 5.0,
+      "qty": 4.0,
       "type": "Indica",
       "thc": "25–28%",
       "cbd": "<1%",
@@ -1163,7 +1238,7 @@
     },
     {
       "name": "Gucci Pink",
-      "qty": 2.0,
+      "qty": 1.5,
       "type": "Indica",
       "thc": "29-32%",
       "cbd": "<1%",
@@ -1192,36 +1267,6 @@
       ]
     },
     {
-      "name": "Bluefin Dream",
-      "qty": 1.0,
-      "type": "Hybrid",
-      "thc": "28–31%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        1300.0,
-        1250.0,
-        1200.0
-      ]
-    },
-    {
-      "name": "Cartel Pink AAAA",
-      "qty": 0.5,
-      "type": "Indica",
-      "thc": "26–29%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/cartel-pink-aaaa.jpg",
-      "newShipment": true,
-      "prices": [
-        1300.0,
-        1250.0,
-        1200.0
-      ]
-    },
-    {
       "name": "Death Bubba Wagyu AAAA",
       "qty": 0.5,
       "type": "Indica",
@@ -1238,7 +1283,7 @@
     },
     {
       "name": "Platinum Pink Snowball",
-      "qty": 2.0,
+      "qty": 1.0,
       "type": "Indica",
       "thc": "28-31%",
       "cbd": "<1%",
@@ -1253,7 +1298,7 @@
     },
     {
       "name": "MKU Snowball",
-      "qty": 2.0,
+      "qty": 1.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -1267,13 +1312,13 @@
       ]
     },
     {
-      "name": "Icy Drip Snowball",
-      "qty": 1.0,
+      "name": "Blue Sharpie Snowball",
+      "qty": 2.0,
       "type": "Hybrid",
-      "thc": "31–34%",
+      "thc": "28–32%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": "cards/icy-drip-snowball.jpg",
+      "image": "cards/blue-sharpie-snowball.jpg",
       "newShipment": true,
       "prices": [
         1450.0,
@@ -1283,7 +1328,7 @@
     },
     {
       "name": "Gelato Cakes Snowball",
-      "qty": 2.0,
+      "qty": 0.5,
       "type": "Indica Dominant",
       "thc": "28–31%",
       "cbd": "<1%",
@@ -1297,14 +1342,74 @@
       ]
     },
     {
-      "name": "Crunch Berry Snowball",
+      "name": "Pink Zkittles Snowball",
       "qty": 1.0,
-      "type": "Indica Dominant",
-      "thc": "27–30%",
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1450.0,
+        1400.0,
+        1350.0
+      ]
+    },
+    {
+      "name": "LOG Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1450.0,
+        1400.0,
+        1350.0
+      ]
+    },
+    {
+      "name": "Death Bubba Snowball",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1450.0,
+        1400.0,
+        1350.0
+      ]
+    },
+    {
+      "name": "Pink Death Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1450.0,
+        1400.0,
+        1350.0
+      ]
+    },
+    {
+      "name": "Sub Zero Snowball",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "27-30%",
       "cbd": "<1%",
       "kgBag": false,
-      "image": "cards/crunch-berry-snowball.jpg",
-      "newShipment": true,
+      "image": null,
+      "newShipment": false,
       "prices": [
         1500.0,
         1450.0,
@@ -1312,18 +1417,138 @@
       ]
     },
     {
-      "name": "Super Boof Cherry Snowball",
-      "qty": 0.5,
-      "type": "Sativa Dominant",
-      "thc": "30–33%",
-      "cbd": "<1%",
+      "name": "Cap Junkie Snowball",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
       "kgBag": false,
-      "image": "cards/super-boof-cherry-snowball.jpg",
-      "newShipment": true,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1500.0,
+        1450.0,
+        1400.0
+      ]
+    },
+    {
+      "name": "Tasty Kush Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1500.0,
+        1450.0,
+        1400.0
+      ]
+    },
+    {
+      "name": "Dank Matter Snowball",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1500.0,
+        1450.0,
+        1400.0
+      ]
+    },
+    {
+      "name": "Rockstar Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
       "prices": [
         1550.0,
         1500.0,
         1450.0
+      ]
+    },
+    {
+      "name": "Gushers Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1550.0,
+        1500.0,
+        1450.0
+      ]
+    },
+    {
+      "name": "Grape Stomper Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1550.0,
+        1500.0,
+        1450.0
+      ]
+    },
+    {
+      "name": "Tropical Fuel Snowball",
+      "qty": 1.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1600.0,
+        1550.0,
+        1500.0
+      ]
+    },
+    {
+      "name": "Hades Bloom Snowball",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1600.0,
+        1550.0,
+        1500.0
+      ]
+    },
+    {
+      "name": "Zookies Snowball",
+      "qty": 2.0,
+      "type": "Hybrid",
+      "thc": "—",
+      "cbd": null,
+      "kgBag": false,
+      "image": null,
+      "newShipment": false,
+      "prices": [
+        1600.0,
+        1550.0,
+        1500.0
       ]
     }
   ],
@@ -1333,13 +1558,13 @@
         "name": "1200mg Chocolate Bar",
         "size": "—",
         "price": 15.0,
-        "qty": 141.0
+        "qty": 1.0
       },
       {
         "name": "1g Distillate Vape Pen",
         "size": "1g",
         "price": 18.75,
-        "qty": 400.0
+        "qty": 80.0
       },
       {
         "name": "2000mg Gummies",
@@ -1351,7 +1576,7 @@
         "name": "2g Live Resin Vape Pen",
         "size": "2g",
         "price": 26.5,
-        "qty": 1648.0
+        "qty": 1523.0
       },
       {
         "name": "3000mg Gummies",
@@ -1363,7 +1588,7 @@
         "name": "500mg Gummies",
         "size": "—",
         "price": 9.0,
-        "qty": 240.0
+        "qty": 165.0
       },
       {
         "name": "Diamonds",
@@ -1381,7 +1606,7 @@
         "name": "Shatter",
         "size": "1g",
         "price": 9.0,
-        "qty": 84.0
+        "qty": 56.0
       },
       {
         "name": "Slim Packs - AAA",
@@ -1443,7 +1668,7 @@
         "name": "Pre Roll Pack",
         "size": "5pk",
         "price": 8.75,
-        "qty": 1570.0
+        "qty": 1710.0
       },
       {
         "name": "Shatter",
@@ -1475,25 +1700,25 @@
         "name": "2000mg",
         "size": "—",
         "price": 17.0,
-        "qty": 44.0
+        "qty": 34.0
       },
       {
         "name": "200mg",
         "size": "—",
         "price": 7.75,
-        "qty": 175.0
+        "qty": 165.0
       },
       {
         "name": "3000mg",
         "size": "—",
         "price": 22.0,
-        "qty": 82.0
+        "qty": 72.0
       },
       {
         "name": "4000mg",
         "size": "—",
         "price": 25.0,
-        "qty": 204.0
+        "qty": 194.0
       },
       {
         "name": "5 Shatter-infused Pre-Rolls Indica",
@@ -1505,7 +1730,7 @@
         "name": "5000mg",
         "size": "—",
         "price": 28.0,
-        "qty": 117.0
+        "qty": 107.0
       },
       {
         "name": "Barn Burners",
@@ -1565,7 +1790,7 @@
         "name": "Pre Roll Tins",
         "size": "—",
         "price": 11,
-        "qty": 2160.0
+        "qty": 2100.0
       },
       {
         "name": "Shatter",
@@ -1577,7 +1802,7 @@
         "name": "Shatter Pack",
         "size": "2g",
         "price": 11.0,
-        "qty": 432.0
+        "qty": 407.0
       },
       {
         "name": "Shatter Pen",
@@ -1597,79 +1822,37 @@
         "name": "6g Dual Cartridge Vape Pen",
         "size": "6g",
         "price": 36.0,
-        "qty": 380.0
-      },
-      {
-        "name": "Badder",
-        "size": "28g",
-        "price": 175.0,
-        "qty": 4.0
-      },
-      {
-        "name": "Badder",
-        "size": "3.5g",
-        "price": 25.0,
-        "qty": 25.0
-      },
-      {
-        "name": "Live Resin",
-        "size": "28g",
-        "price": 175.0,
-        "qty": 4.0
+        "qty": 620.0
       },
       {
         "name": "Live Resin",
         "size": "3.5g",
         "price": 27.5,
-        "qty": 141.0
-      },
-      {
-        "name": "Shatter",
-        "size": "28g",
-        "price": 175.0,
-        "qty": 4.0
+        "qty": 134.0
       },
       {
         "name": "Shatter",
         "size": "3.5g",
         "price": 22.5,
-        "qty": 109.0
+        "qty": 62.0
       },
       {
         "name": "THCA",
         "size": "3.5g",
         "price": 27.5,
-        "qty": 304.0
-      },
-      {
-        "name": "THCA Diamonds",
-        "size": "28g",
-        "price": 175.0,
-        "qty": 4.0
-      },
-      {
-        "name": "Terp Sauce",
-        "size": "28g",
-        "price": 175.0,
-        "qty": 4.0
+        "qty": 279.0
       },
       {
         "name": "Terp Sauce",
         "size": "3.5g",
         "price": 25.0,
-        "qty": 143.0
-      },
-      {
-        "name": "Wax",
-        "size": "28g",
-        "price": 175.0,
-        "qty": 4.0
+        "qty": 118.0
       },
       {
         "name": "Wax",
         "size": "3.5g",
         "price": 27.5,
-        "qty": 57.0
+        "qty": 32.0
       }
     ],
     "DRIZZLE": [
@@ -1753,7 +1936,7 @@
         "name": "600mg",
         "size": "—",
         "price": 9.0,
-        "qty": 139.0
+        "qty": 79.0
       },
       {
         "name": "900mg",
@@ -1793,19 +1976,13 @@
         "name": "1g Vape Cartridge",
         "size": "1g",
         "price": 12.0,
-        "qty": 2520.0
+        "qty": 2490.0
       },
       {
         "name": "3g Vape Pen",
         "size": "3g",
         "price": 29.0,
-        "qty": 356.0
-      },
-      {
-        "name": "9g Triple Chamber Pen",
-        "size": "9g",
-        "price": 60.0,
-        "qty": 50.0
+        "qty": 306.0
       }
     ],
     "IMPORTED HASH": [
@@ -1914,28 +2091,10 @@
         "qty": 76.0
       },
       {
-        "name": "Pegasus 1200mg Gummies",
-        "size": "—",
-        "price": 11.0,
-        "qty": 135.0
-      },
-      {
         "name": "Pegasus 1400mg RSO Gummies",
         "size": "—",
         "price": 13.0,
-        "qty": 112.0
-      },
-      {
-        "name": "Pegasus 2500mg Gummies",
-        "size": "—",
-        "price": 14.0,
-        "qty": 231.0
-      },
-      {
-        "name": "Pegasus 600mg Gummies",
-        "size": "—",
-        "price": 7.0,
-        "qty": 123.0
+        "qty": 82.0
       },
       {
         "name": "Velo 10mg Nicotine",
