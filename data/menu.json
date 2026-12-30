@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stats": {
-    "strains": 103,
-    "lbs": 403.3,
+    "strains": 99,
+    "lbs": 382.3,
     "photos": 35
   },
   "items": [
     {
       "name": "Bumper OG",
-      "qty": 12.7,
+      "qty": 11.7,
       "type": "Indica Dominant",
       "thc": "19-24%",
       "cbd": "<1%",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Halle Berry",
-      "qty": 14.8,
+      "qty": 12.8,
       "type": "Hybrid",
       "thc": "20–30%",
       "cbd": null,
@@ -38,7 +38,7 @@
     },
     {
       "name": "Rock Candy",
-      "qty": 15.8,
+      "qty": 13.8,
       "type": "Indica Dominant",
       "thc": "15–19%",
       "cbd": null,
@@ -53,7 +53,7 @@
     },
     {
       "name": "Pomegranate Lime",
-      "qty": 25.7,
+      "qty": 24.7,
       "type": "Indica Dominant",
       "thc": "16–18%",
       "cbd": null,
@@ -68,7 +68,7 @@
     },
     {
       "name": "Zesty Palms",
-      "qty": 16.7954,
+      "qty": 15.7954,
       "type": "Indica Dominant",
       "thc": "18-22%",
       "cbd": "<1%",
@@ -83,7 +83,7 @@
     },
     {
       "name": "GMO Smalls",
-      "qty": 10.5,
+      "qty": 9.5,
       "type": "Indica Dominant",
       "thc": "22–30%",
       "cbd": null,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Fruit by the Foot Smalls",
-      "qty": 17.1,
+      "qty": 16.1,
       "type": "Indica Dominant",
       "thc": "18–23%",
       "cbd": null,
@@ -113,7 +113,7 @@
     },
     {
       "name": "Banoffee Smalls",
-      "qty": 11.2,
+      "qty": 10.2,
       "type": "Unverified",
       "thc": "Unverified",
       "cbd": null,
@@ -128,7 +128,7 @@
     },
     {
       "name": "Garlic Jam Smalls",
-      "qty": 25.7,
+      "qty": 24.7,
       "type": "Indica Dominant",
       "thc": "16–26%",
       "cbd": null,
@@ -143,7 +143,7 @@
     },
     {
       "name": "OHMS",
-      "qty": 4.0,
+      "qty": 3.0,
       "type": "Hybrid",
       "thc": "22-25%",
       "cbd": "<1%",
@@ -173,7 +173,7 @@
     },
     {
       "name": "Mimosa Smalls",
-      "qty": 5.0,
+      "qty": 4.0,
       "type": "Sativa Dominant",
       "thc": "19–27%",
       "cbd": null,
@@ -218,7 +218,7 @@
     },
     {
       "name": "Black Cherry Mids",
-      "qty": 3.0,
+      "qty": 2.0,
       "type": "Indica Dominant",
       "thc": "20–23%",
       "cbd": null,
@@ -772,21 +772,6 @@
       ]
     },
     {
-      "name": "Cartel Pink Mid",
-      "qty": 1.0,
-      "type": "Indica",
-      "thc": "24–27%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        875.0,
-        850.0,
-        800.0
-      ]
-    },
-    {
       "name": "RS Tuna Mid",
       "qty": 1.0,
       "type": "Indica Dominant",
@@ -968,7 +953,7 @@
     },
     {
       "name": "Craft Pinkman Goos (MOP)",
-      "qty": 4.0,
+      "qty": 3.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -1208,7 +1193,7 @@
     },
     {
       "name": "LSO Iron Rambo Mike Tyson",
-      "qty": 2.0,
+      "qty": 1.0,
       "type": "Indica",
       "thc": "27–30%",
       "cbd": "<1%",
@@ -1387,21 +1372,6 @@
       ]
     },
     {
-      "name": "Pink Death Snowball",
-      "qty": 1.0,
-      "type": "Hybrid",
-      "thc": "—",
-      "cbd": null,
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        1450.0,
-        1400.0,
-        1350.0
-      ]
-    },
-    {
       "name": "Sub Zero Snowball",
       "qty": 2.0,
       "type": "Hybrid",
@@ -1418,7 +1388,7 @@
     },
     {
       "name": "Cap Junkie Snowball",
-      "qty": 2.0,
+      "qty": 1.0,
       "type": "Hybrid",
       "thc": "—",
       "cbd": null,
@@ -1489,36 +1459,6 @@
         1550.0,
         1500.0,
         1450.0
-      ]
-    },
-    {
-      "name": "Grape Stomper Snowball",
-      "qty": 1.0,
-      "type": "Hybrid",
-      "thc": "—",
-      "cbd": null,
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        1550.0,
-        1500.0,
-        1450.0
-      ]
-    },
-    {
-      "name": "Tropical Fuel Snowball",
-      "qty": 1.0,
-      "type": "Hybrid",
-      "thc": "—",
-      "cbd": null,
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        1600.0,
-        1550.0,
-        1500.0
       ]
     },
     {
@@ -1828,7 +1768,7 @@
         "name": "Live Resin",
         "size": "3.5g",
         "price": 27.5,
-        "qty": 134.0
+        "qty": 109.0
       },
       {
         "name": "Shatter",
@@ -1846,13 +1786,13 @@
         "name": "Terp Sauce",
         "size": "3.5g",
         "price": 25.0,
-        "qty": 118.0
+        "qty": 93.0
       },
       {
         "name": "Wax",
         "size": "3.5g",
         "price": 27.5,
-        "qty": 32.0
+        "qty": 7.0
       }
     ],
     "DRIZZLE": [
