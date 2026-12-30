@@ -1826,7 +1826,7 @@
         "name": "500mg CBD",
         "size": "—",
         "price": 9.0,
-        "qty": 80.0
+        "qty": 110.0
       },
       {
         "name": "500mg THC",
@@ -1876,7 +1876,13 @@
         "name": "600mg",
         "size": "—",
         "price": 9.0,
-        "qty": 79.0
+        "qty": 89.0
+      },
+      {
+        "name": "600mg CBD",
+        "size": "—",
+        "price": 10.5,
+        "qty": 20.0
       },
       {
         "name": "900mg",
