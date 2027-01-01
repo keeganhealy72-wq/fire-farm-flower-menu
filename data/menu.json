@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "stats": {
-    "strains": 99,
-    "lbs": 382.3,
-    "photos": 35
+    "strains": 97,
+    "lbs": 372.3,
+    "photos": 34
   },
   "items": [
     {
       "name": "Bumper OG",
-      "qty": 11.7,
+      "qty": 10.7,
       "type": "Indica Dominant",
       "thc": "19-24%",
       "cbd": "<1%",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Halle Berry",
-      "qty": 12.8,
+      "qty": 11.8,
       "type": "Hybrid",
       "thc": "20–30%",
       "cbd": null,
@@ -38,7 +38,7 @@
     },
     {
       "name": "Rock Candy",
-      "qty": 13.8,
+      "qty": 12.8,
       "type": "Indica Dominant",
       "thc": "15–19%",
       "cbd": null,
@@ -53,7 +53,7 @@
     },
     {
       "name": "Pomegranate Lime",
-      "qty": 24.7,
+      "qty": 23.7,
       "type": "Indica Dominant",
       "thc": "16–18%",
       "cbd": null,
@@ -83,7 +83,7 @@
     },
     {
       "name": "GMO Smalls",
-      "qty": 9.5,
+      "qty": 8.5,
       "type": "Indica Dominant",
       "thc": "22–30%",
       "cbd": null,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Fruit by the Foot Smalls",
-      "qty": 16.1,
+      "qty": 13.1,
       "type": "Indica Dominant",
       "thc": "18–23%",
       "cbd": null,
@@ -184,21 +184,6 @@
         575.0,
         550.0,
         525.0
-      ]
-    },
-    {
-      "name": "Cherry Gelato Smalls",
-      "qty": 1.0,
-      "type": "Sativa Dominant",
-      "thc": "18-21%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": null,
-      "newShipment": false,
-      "prices": [
-        600.0,
-        575.0,
-        550.0
       ]
     },
     {
@@ -1012,21 +997,6 @@
       ]
     },
     {
-      "name": "Craft Death Tuna",
-      "qty": 1.0,
-      "type": "Indica",
-      "thc": "28–31%",
-      "cbd": "<1%",
-      "kgBag": false,
-      "image": "cards/craft-death-tuna.jpg",
-      "newShipment": true,
-      "prices": [
-        1000.0,
-        975.0,
-        925.0
-      ]
-    },
-    {
       "name": "Iced Bluefin Diesel",
       "qty": 2.0,
       "type": "Hybrid",
@@ -1516,7 +1486,7 @@
         "name": "2g Live Resin Vape Pen",
         "size": "2g",
         "price": 26.5,
-        "qty": 1523.0
+        "qty": 1423.0
       },
       {
         "name": "3000mg Gummies",
@@ -1546,7 +1516,7 @@
         "name": "Shatter",
         "size": "1g",
         "price": 9.0,
-        "qty": 56.0
+        "qty": 28.0
       },
       {
         "name": "Slim Packs - AAA",
@@ -1608,7 +1578,7 @@
         "name": "Pre Roll Pack",
         "size": "5pk",
         "price": 8.75,
-        "qty": 1710.0
+        "qty": 1620.0
       },
       {
         "name": "Shatter",
@@ -1682,7 +1652,7 @@
         "name": "Budder Jar",
         "size": "2g",
         "price": 15.0,
-        "qty": 130.0
+        "qty": 120.0
       },
       {
         "name": "Craft Canned Cannabis",
@@ -1724,7 +1694,7 @@
         "name": "Liquid Diamond",
         "size": "2g",
         "price": 16.0,
-        "qty": 39.0
+        "qty": 29.0
       },
       {
         "name": "Pre Roll Tins",
@@ -1742,7 +1712,7 @@
         "name": "Shatter Pack",
         "size": "2g",
         "price": 11.0,
-        "qty": 407.0
+        "qty": 377.0
       },
       {
         "name": "Shatter Pen",
@@ -1762,7 +1732,7 @@
         "name": "6g Dual Cartridge Vape Pen",
         "size": "6g",
         "price": 36.0,
-        "qty": 620.0
+        "qty": 580.0
       },
       {
         "name": "Live Resin",
@@ -1774,7 +1744,7 @@
         "name": "Shatter",
         "size": "3.5g",
         "price": 22.5,
-        "qty": 62.0
+        "qty": 22.0
       },
       {
         "name": "THCA",
@@ -1864,7 +1834,7 @@
         "name": "1200mg",
         "size": "—",
         "price": 15.0,
-        "qty": 79.0
+        "qty": 69.0
       },
       {
         "name": "300mg",
